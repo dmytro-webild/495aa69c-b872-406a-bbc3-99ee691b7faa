@@ -33,7 +33,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutRingStatement" data-webild-section-id="AboutRingStatement-1" data-section="about">
         <AboutRingStatement
           tag="O nás"
-          title="Fitko Eden je místo, kde na vás záleží. Spojujeme vášeň pro pohyb s prostředím, které vybízí k relaxaci."
+          title="Fitko Eden je místo, kde na Vás záleží. Spojujeme vášeň pro pohyb s prostředím, které vybízí k relaxaci."
           items={[
             {
               title: "20+ lekcí týdně",
