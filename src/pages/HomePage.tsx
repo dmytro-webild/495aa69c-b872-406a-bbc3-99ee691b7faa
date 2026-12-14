@@ -1,6 +1,7 @@
 import HeroFloatingCard from "@/components/sections/hero/HeroFloatingCard";
 import AboutRingStatement from "@/components/sections/about/AboutRingStatement";
 import ProductCardTiers from "@/components/sections/product/ProductCardTiers";
+import GalleryGlassCarousel from "@/components/sections/gallery/GalleryGlassCarousel";
 import FaqRippleAccordion from "@/components/sections/faq/FaqRippleAccordion";
 import PricingRingPlans from "@/components/sections/pricing/PricingRingPlans";
 import TestimonialRingQuotes from "@/components/sections/testimonial/TestimonialRingQuotes";
@@ -114,6 +115,10 @@ export default function HomePage() {
             }
           ]}
         />
+      </div>
+
+      <div id="galerie" data-webild-section="GalleryGlassCarousel" data-webild-section-id="GalleryGlassCarousel-1" data-section="galerie">
+        <GalleryGlassCarousel />
       </div>
 
       <div id="faq" data-webild-section="FaqRippleAccordion" data-webild-section-id="FaqRippleAccordion-1" data-section="faq">

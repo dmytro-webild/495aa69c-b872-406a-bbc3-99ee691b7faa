@@ -18,6 +18,10 @@ export default function Layout() {
               href: "#highlights"
             },
             {
+              name: "Galerie",
+              href: "#galerie"
+            },
+            {
               name: "Wellness",
               href: "#faq"
             },
@@ -73,6 +77,10 @@ export default function Layout() {
                 {
                   text: "O nás",
                   href: "#about"
+                },
+                {
+                  text: "Fotogalerie",
+                  href: "#galerie"
                 },
                 {
                   text: "Hodnocení klientů",
