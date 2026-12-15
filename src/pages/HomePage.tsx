@@ -1,10 +1,10 @@
-import HeroFloatingCard from "@/components/sections/hero/HeroFloatingCard";
+import ScreenWellHero from "@/components/showcase/ScreenWellHero";
 import AboutRingStatement from "@/components/sections/about/AboutRingStatement";
 import ProductCardTiers from "@/components/sections/product/ProductCardTiers";
 import GalleryGlassCarousel from "@/components/sections/gallery/GalleryGlassCarousel";
 import FaqRippleAccordion from "@/components/sections/faq/FaqRippleAccordion";
 import PricingRingPlans from "@/components/sections/pricing/PricingRingPlans";
-import TestimonialRingQuotes from "@/components/sections/testimonial/TestimonialRingQuotes";
+import TiltedQuoteDrift from "@/components/showcase/TiltedQuoteDrift";
 import ContactRingForm from "@/components/sections/contact/ContactRingForm";
 import LoaderRingCounter from "@/components/loaders/LoaderRingCounter";
 
@@ -15,9 +15,9 @@ export default function HomePage() {
         brand="Fitko Eden"
       />
 
-      <div id="home" data-webild-section="HeroFloatingCard" data-webild-section-id="HeroFloatingCard-1" data-section="home">
-        <HeroFloatingCard
-          shape="split"
+      <div id="home" data-webild-section="ScreenWellHero" data-webild-section-id="ScreenWellHero-1" data-section="home">
+        <ScreenWellHero
+          tag="Fitko Eden"
           title="Najděte svou rovnováhu a energii"
           description="Prostor pro pohyb, zdraví i odpočinek. Objevte Fitko Eden."
           primaryButton={{
@@ -28,6 +28,17 @@ export default function HomePage() {
             text: "Rezervovat lekci",
             href: "#contact"
           }}
+          screens={[
+            "https://img.b2bpic.net/free-photo/front-view-young-female-white-shirt-black-trousers-doing-yoga_140725-23368.jpg",
+            "https://img.b2bpic.net/free-photo/side-view-young-woman-sitting-wooden-bench-relaxing-sauna_23-2147867894.jpg",
+            "https://img.b2bpic.net/free-photo/brunette-meditating-home_23-2147802465.jpg",
+            "https://img.b2bpic.net/free-photo/women-practicing-yoga-studio_23-2151986694.jpg",
+            "https://img.b2bpic.net/free-photo/full-shot-smiley-woman-doing-splits_23-2148877090.jpg",
+            "https://img.b2bpic.net/free-photo/group-women-posing-after-fitness-class_23-2148387815.jpg",
+            "https://img.b2bpic.net/free-photo/pregnant-woman-doing-exercises-with-special-equipment-fit-blonde-woman-working-out-gym-woman-wearing-grey-sportive-leggins-top_1157-51520.jpg",
+            "https://img.b2bpic.net/free-photo/modern-wooden-sauna-with-panoramic-windows-design-harmony_169016-70065.jpg",
+            "https://img.b2bpic.net/free-photo/girl-gym-doing-yoga_1303-5828.jpg"
+          ]}
         />
       </div>
 
@@ -196,11 +207,11 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonial" data-webild-section="TestimonialRingQuotes" data-webild-section-id="TestimonialRingQuotes-1" data-section="testimonial">
-        <TestimonialRingQuotes
+      <div id="testimonial" data-webild-section="TiltedQuoteDrift" data-webild-section-id="TiltedQuoteDrift-1" data-section="testimonial">
+        <TiltedQuoteDrift
           tag="Zkušenosti"
           title="Co o nás říkají"
-          titleDim="naši spokojení návštěvníci"
+          titleAccent="naši spokojení návštěvníci"
           items={[
             {
               quote: "Fitko Eden je moje druhá rodina. Vždy odcházím nabitá energií a s úsměvem na tváři po každé lekci pilates.",
