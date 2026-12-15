@@ -35,9 +35,9 @@ export default function HomePage() {
             "https://img.b2bpic.net/free-photo/women-practicing-yoga-studio_23-2151986694.jpg",
             "https://img.b2bpic.net/free-photo/full-shot-smiley-woman-doing-splits_23-2148877090.jpg",
             "https://img.b2bpic.net/free-photo/group-women-posing-after-fitness-class_23-2148387815.jpg",
-            "photo://pilates workout machine exercise",
-            "photo://finnish wooden sauna relaxation",
-            "photo://yoga pose peaceful mat"
+            "https://img.b2bpic.net/free-photo/pregnant-woman-doing-exercises-with-special-equipment-fit-blonde-woman-working-out-gym-woman-wearing-grey-sportive-leggins-top_1157-51520.jpg",
+            "https://img.b2bpic.net/free-photo/modern-wooden-sauna-with-panoramic-windows-design-harmony_169016-70065.jpg",
+            "https://img.b2bpic.net/free-photo/girl-gym-doing-yoga_1303-5828.jpg"
           ]}
         />
       </div>
