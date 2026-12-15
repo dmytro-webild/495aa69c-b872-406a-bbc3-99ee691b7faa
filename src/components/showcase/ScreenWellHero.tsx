@@ -29,9 +29,9 @@ const DEFAULT_SCREENS = [
   "https://img.b2bpic.net/free-photo/women-practicing-yoga-studio_23-2151986694.jpg",
   "https://img.b2bpic.net/free-photo/full-shot-smiley-woman-doing-splits_23-2148877090.jpg",
   "https://img.b2bpic.net/free-photo/group-women-posing-after-fitness-class_23-2148387815.jpg",
-  "photo://woman doing pilates reformer exercise",
-  "photo://relaxing in finnish sauna wellness",
-  "photo://yoga practice peaceful studio",
+  "https://img.b2bpic.net/free-photo/woman-practising-pilates-pilates-reformer_1303-14773.jpg",
+  "https://img.b2bpic.net/free-photo/enjoying-sauna_1098-15862.jpg",
+  "https://img.b2bpic.net/free-photo/full-shot-pregnant-woman-meditating_23-2150310606.jpg",
 ];
 
 const RADIUS = 5;
